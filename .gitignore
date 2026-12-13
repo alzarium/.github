@@ -1,0 +1,9 @@
+# Local editor backups and swap files
+*~
+*.swp
+*.swo
+*.bak
+
+# Desktop metadata
+.DS_Store
+Thumbs.db
